@@ -174,6 +174,8 @@ http://dancehits80.denvs.ru:8080/index.m3u8
 https://cdn.rostelekom-tv.xyz/live/WAYU4PTJ_VVz4wAQ.m3u8
 #EXTINF:-1 tvg-id="s0.doktor" tvg-logo="https://i.imgur.com/VNirxxn.png" group-title="Образование;Стиль жизни",Доктор
 http://31.148.48.15/Doktor/index.m3u8
+#EXTINF:-1 tvg-id="s0.docubox-hd" tvg-logo="https://i.imgur.com/pX4U9OG.png" group-title="Документальные",DocuBox Russia
+http://dtv.vol.net.ua/DOCUBOX-HD/index.m3u8
 #EXTINF:-1 tvg-id="s0.domkino" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png" group-title="Кино",Дом кино
 http://88.212.15.50/live/test_dom_kino/playlist.m3u8
 #EXTINF:-1 tvg-id="s0.domkino-premium" tvg-logo="https://i.imgur.com/rJpQtvK.png" group-title="Кино",Дом кино Премиум
@@ -351,6 +353,8 @@ http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 #EXTINF:-1 tvg-id="s0.mir-belogoria" tvg-logo="https://mirbelogorya.ru/images/logo/Logo_Mir_Belogorya_purple_gradient.png" group-title="Другое",Мир Белогорья
 http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
+#EXTINF:-1 tvg-id="s0.m1global" tvg-logo="https://i.imgur.com/QhdxNsB.png" group-title="Спорт",M1 Global
+https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
 #EXTINF:-1 tvg-id="s0.moskva-24" tvg-logo="https://i.imgur.com/gXbUMVy.png" group-title="Общие",Москва-24
 https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
 #EXTINF:-1 tvg-id="s0.doverie" tvg-logo="https://i.imgur.com/QDqDQzt.png" group-title="Общие",Москва. Доверие
@@ -385,6 +389,8 @@ http://185.23.80.23:8080/NANO_HD/index.m3u8
 https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8
 #EXTINF:-1 tvg-id="s0.nashe-novoe-kino" tvg-logo="https://i.imgur.com/IOxIsPj.png" group-title="Кино",Наше новое кино
 http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
+#EXTINF:-1 tvg-id="s0.national-geographic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Документальные",National Geographic Россия
+http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8
 #EXTINF:-1 tvg-id="s0.nat-geo-wild-pl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Документальные",National Geographic Wild Россия
 https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="s0.nauka" tvg-logo="https://i.imgur.com/ZZxzueO.png" group-title="Документальные",Наука [UA]
@@ -525,8 +531,6 @@ https://live-gtrk.smotrim.ru/vgtrk/samara/samara24-hd/index.m3u8
 https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="s0.sankt-peterburg" tvg-logo="https://i.imgur.com/9At4oG7.png" group-title="Другое",Санкт-Петербург
 https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8
-#EXTINF:-1 tvg-id="s0.sapfir" tvg-logo="https://i.imgur.com/NMOBvle.png" group-title="Сериалы",Сапфир
-http://77.232.131.211/Sapfir/manifest.m3u8
 #EXTINF:-1 tvg-id="s0.sarafan" tvg-logo="https://i.imgur.com/u4q1rMT.png" group-title="Другое",Сарафан
 http://31.148.48.15/Sarafan/index.m3u8
 #EXTINF:-1 tvg-id="s0.7tv" tvg-logo="https://i.imgur.com/GpCwqUF.png" group-title="Другое",7ТВ
@@ -542,7 +546,7 @@ https://cdn-dvr.ntv.ru/Shef/index.m3u8
 #EXTINF:-1 tvg-id="s0.shopping-live" tvg-logo="https://i.imgur.com/EMmGnjV.png" group-title="Торговые",Shopping Live
 https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="s0.sibir24" tvg-logo="https://i.imgur.com/jgwQPl0.png" group-title="Общие",Сибирь 24
-https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/sibir24-hd/index.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/sibir24-hd/index.m3u8
 #EXTINF:-1 tvg-id="s0.simfer24" tvg-logo="https://i.imgur.com/S2QJ3bc.png" group-title="Общие",Симферополь 24
 https://simf.1tvcrimea.ru/simferopol24.m3u8
 #EXTINF:-1 tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/skoraya_pom_llive.jpg" group-title="Сериалы",Скорая помощь
